@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Panadería Don Fermín</title>
+  <link rel="stylesheet" href="style/style.css">
+</head>
+<body>
+  <header>
+    <h1>Panadería Don Fermín</h1>
+    <div id="cart-icon">
+      🛒 <span id="cart-count">0</span> items - Total: $<span id="cart-total">0</span>
+    </div>
+  </header>
+
+  <div id="cart-modal" class="modal">
+    <div class="modal-content">
+      <h2>Carrito de Compras</h2>
+      <div id="cart-items"></div>
+      <div class="cart-total">
+        <strong>Total: $<span id="modal-cart-total">0</span></strong>
+      </div>
+      <button onclick="clearCart()">Vaciar Carrito</button>
+      <button onclick="finalizePurchase()">Finalizar compra</button>
+      <button onclick="closeCart()">Cerrar</button>
+    </div>
+  </div>
+
+  <main>
+    <section id="inicio">
+      <h2>Inicio</h2>
+      <img src="assets/p.m..png" alt="Banner Panadería Don Fermín" class="banner-img">
+      <p>Bienvenidos a nuestra panadería, donde cada día horneamos con amor y tradición.</p>
+    </section>
+
+    <section id="productos">
+      <h2>Catálogo</h2>
+
+      <h3>Dulces</h3>
+      <div class="producto">
+        <img class="producto-img" src="assets/MDM.jpg" alt="Medialuna dulce">
+        <div class="producto-detalle">
+          <h4>Medialuna dulce</h4>
+          <p>$700 - Manteca, glaseado suave.</p>
+          <div class="producto-actions">
+            <input type="number" min="1" value="1" class="cantidad">
+            <button onclick="addToCart('Medialuna dulce', 700, this)">Agregar al carrito</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="producto">
+        <img class="producto-img" src="assets/v.jpg" alt="Vigilante">
+        <div class="producto-detalle">
+          <h4>Vigilante</h4>
+          <p>$900 - Con dulce de membrillo y pastelera.</p>
+          <div class="producto-actions">
+            <input type="number" min="1" value="1" class="cantidad">
+            <button onclick="addToCart('Vigilante', 900, this)">Agregar al carrito</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="producto">
+        <img class="producto-img" src="assets/tdcoco.jpg" alt="Torta de coco">
+        <div class="producto-detalle">
+          <h4>Torta de coco</h4>
+          <p>$6000 - Molde 26 cm, 12 porciones.</p>
+          <div class="producto-actions">
+            <input type="number" min="1" value="1" class="cantidad">
+            <button onclick="addToCart('Torta de coco', 6000, this)">Agregar al carrito</button>
+          </div>
+        </div>
+      </div>
+
+      <h3>Salados</h3>
+      <div class="producto">
+        <img class="producto-img" src="assets/Pan.f.jpg" alt="Pan francés">
+        <div class="producto-detalle">
+          <h4>Pan francés (kg)</h4>
+          <p>$2000 - Clásico, crujiente.</p>
+          <div class="producto-actions">
+            <input type="number" min="1" value="1" class="cantidad">
+            <button onclick="addToCart('Pan francés (kg)', 2000, this)">Agregar al carrito</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="producto">
+        <img class="producto-img" src="assets/chipa.jpg" alt="Chipá">
+        <div class="producto-detalle">
+          <h4>Chipá (100g)</h4>
+          <p>$500 - En pequeñas bolsas, de queso.</p>
+          <div class="producto-actions">
+            <input type="number" min="1" value="1" class="cantidad">
+            <button onclick="addToCart('Chipá (100g)', 500, this)">Agregar al carrito</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="producto">
+        <img class="producto-img" src="assets/sandwich.jpg" alt="Sándwich de miga">
+        <div class="producto-detalle">
+          <h4>Sándwich de miga</h4>
+          <p>$1200 - Jamón y queso, triple.</p>
+          <div class="producto-actions">
+            <input type="number" min="1" value="1" class="cantidad">
+            <button onclick="addToCart('Sándwich de miga', 1200, this)">Agregar al carrito</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="nosotros">
+      <h2>Nosotros</h2>
+      <p>Somos una panadería familiar con más de 30 años de historia en el barrio. Nuestra misión es ofrecer productos frescos, artesanales y con el sabor de siempre.</p>
+    </section>
+
+    <section id="contacto">
+      <h2>Contacto</h2>
+      <p>📞 Teléfono: (02267) 443041</p>
+      <p>📍 Dirección: Avenida siempre viva 123, Springfield</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Autor: Rodriguez Mateo 
+        Cardinalli Martin
+    </p>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
